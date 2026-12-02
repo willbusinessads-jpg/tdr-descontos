@@ -143,6 +143,30 @@ footer .big{font-weight:900;letter-spacing:.01em}
 .btn{background:#25d366;color:#06301a;box-shadow:0 0 0 2px var(--bg),0 0 0 3.5px var(--acc),0 14px 40px -10px rgba(37,211,102,.55)}
 .btn .ic{background:#06301a;color:#25d366}
 .btn:after{background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent)}
+/* primeira dobra compacta */
+.chips-after{margin:20px 0 0}
+.lead + div.rv{margin-top:22px}
+@media (max-width:600px){
+  .wrap{padding-top:12px}
+  .hero{padding:16px 0 0}
+  .avatar{width:90px;height:90px}
+  .avatar:before{inset:-4px}
+  .avatar:after{inset:-11px}
+  .avatar img{border-width:2px}
+  .handle{margin-top:16px;font-size:.74rem}
+  .word{margin-top:6px;font-size:1.1rem}
+  .tags{margin-top:6px;font-size:.72rem}
+  .marquee{margin:16px 0 0;padding:8px 0}
+  .marquee .track,.marquee .track em{font-size:1.1rem}
+  .lead{margin-top:18px}
+  .lead h1{font-size:clamp(1.7rem,7.6vw,2.4rem);line-height:1.02}
+  .lead p{margin-top:10px;font-size:.9rem;line-height:1.42}
+  .lead + div.rv{margin-top:16px}
+  .btn{padding:7px 7px 7px 22px;font-size:1.2rem}
+  .btn .ic{width:46px;height:46px}
+  .note{margin-top:10px}
+  .chips-after{margin-top:16px}
+}
 </style>
 </head>
 <body>
@@ -176,13 +200,13 @@ footer .big{font-weight:900;letter-spacing:.01em}
     <p>Entre no grupo <b>TDR Descontos</b>, do Trilha do Roia, e receba no WhatsApp promoções, cupons e descontos selecionados em equipamentos, peças e acessórios.</p>
   </section>
 
-  <div class="chips rv">
-    <span>Acesso imediato</span><span>Direto no WhatsApp</span><span>Promoções todo dia</span>
-  </div>
 
   <div class="rv">
     <a class="btn js-join" href="#LINK-DO-GRUPO" rel="noopener">Entrar no grupo<span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.5 2 12.04 2zm5.8 14.1c-.24.68-1.42 1.3-1.950 1.34-.5.05-.97.24-3.27-.68-2.77-1.09-4.52-3.940-4.66-4.120-.14-.18-1.120-1.490-1.120-2.840 0-1.35.71-2.01.96-2.29.25-.27.55-.34.73-.34l.53.01c.17.01.4-.06.62.48.24.56.8 1.94.87 2.08.07.14.12.3.02.48-.09.18-.14.3-.27.46-.14.16-.29.36-.41.48-.14.14-.28.29-.12.56.16.27.71 1.17 1.52 1.9 1.05.93 1.93 1.22 2.2 1.36.27.14.43.12.59-.07.16-.18.68-.79.86-1.06.18-.27.36-.23.61-.14.25.09 1.59.75 1.86.89.27.14.45.2.52.32.07.11.07.66-.17 1.34z"/></svg></span></a>
     <p class="note">Gratuito · Em menos de 1 minuto você está dentro</p>
+  </div>
+  <div class="chips chips-after rv">
+    <span>Acesso imediato</span><span>Direto no WhatsApp</span><span>Promoções todo dia</span>
   </div>
 
   <section class="sec">
